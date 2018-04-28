@@ -15,9 +15,14 @@ bin/rake db:migrate:status
 - 1つマイグレートを戻す
 bin/rake db:rollback
 
-## データベース系
-- コンソールを開く
+## コンソール系
+- DB
 bin/rails db
-
+- rails
+bin/rails c
+- カラム名取得
+Book.column_names
+- テストデータ作成
+book = Book.new(title: "エンジニアリング組織論への招待", image: "360a814e-c694-4cc7-bfc4-cde8aba05c6e.jpg", status: 2, return_date: "0000-00-00")
 ```
 
