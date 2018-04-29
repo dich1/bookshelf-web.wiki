@@ -24,7 +24,9 @@ bin/rake erd attributes=foreign_keys,primary_keys,content,timestamp filename=erd
 - クラス図
 yard doc 
 yard graph --full -f bookshelf.dot
-dot -Tpng bookshelf.dot  -o bookshelf.png
+dot -Tpng bookshelf.dot -o bookshelf.png
+- ファイル
+yardoc books_controller.rb
 
 ## コンソール系
 - DB
