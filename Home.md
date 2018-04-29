@@ -1,12 +1,14 @@
 # コマンド集
 ```
 ## generate、destoroy系  
-- コントローラーだけ(階層指定)
-bin/rails g controller api::books index --skip-template-engine
-bin/rails d controller api::books index --skip-template-engine
+- 階層指定してコントローラーだけ(CRUDメソッドを含む)
+bin/rails g scaffold_controller api::book --skip-template-engine --skip-helper --skip-jbuilder
+bin/rails d scaffold_controller api::book --skip-template-engine --skip-helper --skip-jbuilder
 - モデルとマイグレーションファイル
-bin/rails g model book title:string image:string status:integer return_date:date 
-bin/rails g model book_detail memo:text  
+bin/rails g model book title:string image:string status:integer return_date:date
+bin/rails d model book title:string image:string status:integer return_date:date
+bin/rails g model book_detail memo:text
+bin/rails d model book_detail memo:text  
 
 ## マイグレート系
 - マイグレート
