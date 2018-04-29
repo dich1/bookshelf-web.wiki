@@ -1,9 +1,10 @@
 # コマンド集
 ```
-## generate系  
-- コントローラーだけ作る
-bin/rails g controller books index --skip-template-engine
-- モデルとマイグレーションファイル作る
+## generate、destoroy系  
+- コントローラーだけ(階層指定)
+bin/rails g controller api::books index --skip-template-engine
+bin/rails d controller api::books index --skip-template-engine
+- モデルとマイグレーションファイル
 bin/rails g model book title:string image:string status:integer return_date:date 
 bin/rails g model book_detail memo:text  
 
@@ -18,11 +19,35 @@ bin/rake db:rollback
 ## コンソール系
 - DB
 bin/rails db
+   - 終了
+   ¥q
 - rails
 bin/rails c
+   - データ改行
+   ¥x
+   - 終了
+   quite
 - カラム名取得
 Book.column_names
+BookDetail.column_names
 - テストデータ作成
 book = Book.new(title: "エンジニアリング組織論への招待", image: "360a814e-c694-4cc7-bfc4-cde8aba05c6e.jpg", status: 2, return_date: "0000-00-00")
+book_detail = BookDetail.new(memo: "メモ情報")
+- テストデータ保存
+book.save
+book_detail.save
+- データ取得系
+Book.all
+Book_detail.all
+Book.find(1)
+Book.find_by(status: 2)
+Book.first
+Book.last
+Book.where(status: 2).first
+Book.where(status: 2).last
+- データ削除系
+book = Book.find(1)
+book.destroy
+Book.destroy_all
 ```
 
