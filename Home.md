@@ -16,6 +16,10 @@ bin/rake db:migrate:status
 - 1つマイグレートを戻す
 bin/rake db:rollback
 
+## ドキュメント生成系
+- ER図
+bin/rake erd attributes=foreign_keys,primary_keys,content,timestamp filename=erd filetype=pdf
+
 ## コンソール系
 - DB
 bin/rails db
