@@ -35,7 +35,7 @@ bin/rails db
    ¥q
 - rails
 bin/rails c
-   - データ改行
+   - データ改行(SELECTの結果を見易くする)
    ¥x
    - 終了
    quite
