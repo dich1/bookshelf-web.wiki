@@ -17,8 +17,14 @@ bin/rake db:migrate:status
 bin/rake db:rollback
 
 ## ドキュメント生成系
+brew install Graphviz(ER図、クラス図生成で必要)
+gem install yard(クラス図生成で必要)
 - ER図
 bin/rake erd attributes=foreign_keys,primary_keys,content,timestamp filename=erd filetype=pdf
+- クラス図
+yard doc 
+yard graph --full -f bookshelf.dot
+dot -Tpng bookshelf.dot  -o bookshelf.png
 
 ## コンソール系
 - DB
