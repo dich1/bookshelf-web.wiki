@@ -1,4 +1,4 @@
-# bookshelf-sinatraとの対応表
+# URL対応表
 |API名 | sinatra URL | sinatra body | rails URL | rails body |
 ----|----|----|----|---- 
 | 本一覧取得 | get /api/books/ ?page= &status= |  |  |  |
