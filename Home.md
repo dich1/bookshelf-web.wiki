@@ -35,6 +35,8 @@ yardoc books_controller.rb
 bin/rails db
    - 終了
    ¥q
+   - テーブル定義
+   \d books
 - rails
 bin/rails c
    - データ改行(SELECTの結果を見易くする)
