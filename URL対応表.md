@@ -16,18 +16,18 @@
 # URL対応表
 |API名 | rails URL | rails body |
 ----|----|----|
-| 本 | get /api/books/ |  |
-| 本 | post /api/books/:id |  |
-| 本 | patch /api/books/:id |  |
-| 本 | put /api/books/:id |  |
-| 本 | delete /api/books/:id |  |
-| メモ | get /api/memos/ |  |
-| メモ | post /api/memos/:id |  |
-| メモ | patch /api/memos/:id |  |
-| メモ | put /api/memos/:id |  |
-| メモ | delete /api/memos/:id |  |
-| 履歴 | get /api/histories/:id |  |
-| 履歴 | post /api/histories/:id |  |
-| 履歴 | patch /api/histories/:id |  |
-| 履歴 | put /api/histories/:id |  |
-| 履歴 | delete /api/histories/:id |  |
+| 本一覧取得 | get /api/books/ |  |
+| 本登録 | post /api/books/:id |  |
+| 本更新 | patch /api/books/:id |  |
+| 本更新 | put /api/books/:id |  |
+| 本削除 | delete /api/books/:id |  |
+| メモ取得 | get /api/memos/ |  |
+| メモ登録 | post /api/memos/:id |  |
+| メモ更新 | patch /api/memos/:id |  |
+| メモ更新 | put /api/memos/:id |  |
+| メモ削除 | delete /api/memos/:id |  |
+| 履歴一覧取得 | get /api/histories/:id |  |
+| 履歴登録 | post /api/histories/:id |  |
+| 履歴更新 | patch /api/histories/:id |  |
+| 履歴更新 | put /api/histories/:id |  |
+| 履歴削除 | delete /api/histories/:id |  |
