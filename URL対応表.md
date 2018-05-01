@@ -21,8 +21,7 @@
 | 本更新 | patch /api/books/:id |  |
 | 本更新 | put /api/books/:id |  |
 | 本削除 | delete /api/books/:id |  |
-| メモ取得 | get /api/memos/ |  |
-| メモ登録 | post /api/memos/:id |  |
+| メモ取得 | get /api/memos/:id |  |
 | メモ更新 | patch /api/memos/:id |  |
 | メモ更新 | put /api/memos/:id |  |
 | メモ削除 | delete /api/memos/:id |  |
