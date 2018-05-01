@@ -19,14 +19,13 @@
 | 本一覧取得 | get /api/books/ |  |
 | 本登録 | post /api/books/:id |  |
 | 本更新 | patch /api/books/:id |  |
-| 本更新 | put /api/books/:id |  |
 | 本削除 | delete /api/books/:id |  |
 | メモ取得 | get /api/memos/:id |  |
+| メモ登録 | post /api/memos/:id |  |
 | メモ更新 | patch /api/memos/:id |  |
-| メモ更新 | put /api/memos/:id |  |
 | メモ削除 | delete /api/memos/:id |  |
 | 履歴一覧取得 | get /api/histories/:id |  |
 | 履歴登録 | post /api/histories/:id |  |
 | 履歴更新 | patch /api/histories/:id |  |
-| 履歴更新 | put /api/histories/:id |  |
 | 履歴削除 | delete /api/histories/:id |  |
+| User足す | | |
