@@ -1,9 +1,9 @@
 # URL対応表
 |API名 | sinatra URL | sinatra body | rails URL | rails body |
 ----|----|----|----|---- 
-| 本一覧取得 | get /api/books/ ?page= &status= |  | get /api/books/ |  |
-| 本ステータス毎数取得 | get /api/books/count/ |  | get /api/books/count/ |  |
-| 本登録 | post /api/book/ | title image status | post /api/books/ | title image status |
+| 本一覧取得 | get /api/books/ ?page= &status= |  |  |  |
+| 本ステータス毎数取得 | get /api/books/count/ |  |  |  |
+| 本登録 | post /api/book/ | title image status |  |  |
 | 本更新 | put /api/book/ | id title image status |  |  |
 | 本削除 | delete /api/book/ | id | delete /api/books/:id |  |
 | 申請中更新 | put /api/book/petition/ | id |  |  |
