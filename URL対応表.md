@@ -14,7 +14,7 @@
 | 本詳細更新 | get /api/book/detail/ | id memo |
 
 # URL対応表
-|API名 | rails URL | rails body |
+|API名 | rails URL | rails params |
 ----|----|----|
 | 本一覧取得 | get /api/books/ |  |
 | 本登録 | post /api/books/:id |  |
