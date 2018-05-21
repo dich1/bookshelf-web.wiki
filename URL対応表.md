@@ -1,4 +1,4 @@
-# URL対応表
+# sinatra
 |API名 | sinatra URL | sinatra params |
 ----|----|----|
 | 本一覧取得 | get /api/books/ | ?page= &status= |
@@ -13,7 +13,7 @@
 | 本詳細取得 | get /api/book/detail/ | id |
 | 本詳細更新 | get /api/book/detail/ | id memo |
 
-# URL対応表
+# rails
 |API名 | rails URL | rails params |
 ----|----|----|
 | 本一覧取得 | get /api/books/ |  |
