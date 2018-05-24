@@ -20,8 +20,8 @@
 | 本登録 | post /api/books/|  |
 | 本更新 | patch /api/books/:id |  |
 | 本削除 | delete /api/books/:id |  |
-| [検討中]返却予定日更新 | patch /api/books/histories/return-due-date/ | |
-| [検討中]返却日更新 | patch /api/books/histories/return-date/ | |
+| [検討中]返却予定日更新 | patch /api/books/ | |
+| [検討中]返却日更新 | patch /api/books/ | |
 | メモ取得 | get /api/memos/:id |  |
 | メモ登録 | post /api/memos/ |  |
 | メモ更新 | patch /api/memos/:id |  |
