@@ -20,14 +20,12 @@
 | 本登録 | post /api/books/|  |
 | 本更新 | patch /api/books/:id |  |
 | 本削除 | delete /api/books/:id |  |
-| [検討中]返却予定日更新 | patch /api/books/ | |
-| [検討中]返却日更新 | patch /api/books/ | |
+| 貸出一覧取得 | get /api/books/:book_id/lendings |  |
+| 貸出登録 | post /api/books/:book_id/lendings |  |
+| 貸出更新(返却予定日更新) | patch /api/lendings/:id | |
+| 貸出削除(返却日更新) | delete /api/lendings/:id | |
 | メモ取得 | get /api/memos/:id |  |
 | メモ登録 | post /api/memos/ |  |
 | メモ更新 | patch /api/memos/:id |  |
 | メモ削除 | delete /api/memos/:id |  |
-| 履歴一覧取得 | get /api/histories/:id |  |
-| 履歴登録 | post /api/histories/ |  |
-| 履歴更新 | patch /api/histories/:id |  |
-| 履歴削除 | delete /api/histories/:id |  |
 | User足す | | |
