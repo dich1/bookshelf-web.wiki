@@ -17,4 +17,15 @@ rbenv install 2.4.2
 rbenv rehash
 rbenv global 2.4.2
 ruby -v
+which ruby
+
+mkdir -p /var/www/bookshelf-web
+cd /var/www/bookshelf-web
+sudo gem install bundler --no-rdoc --no-ri
+sudo rbenv rehash
+sudo bundle init
+sudo bundle install --path vendor/bundle
+sudo yum install postgresql-devel
+sudo yum install postgresql-server
+sudo gem install pg
 ```
