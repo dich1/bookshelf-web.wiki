@@ -3,20 +3,23 @@ sudo yum install nginx
 nginx -v
 sudo vim /etc/nginx/nginx.conf
 # 設定ファイル編集
-sudo yum -y install gcc-c++ openssl-devel git readline-devel
-mkdir ~/.rbenv
-git clone https://github.com/rbenv/rbenv.git ~/.rbenv
-mkdir ~/.rbenv/plugins ~/.rbenv/plugins/ruby-build
-git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
-cd ~/.rbenv/plugins/ruby-build
-sudo ./install.sh
-echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel git
+mkdir -p ~/.rbenv/shims ~/.rbenv/versions  
+cd ~/.rbenv
+sudo git clone git://github.com/sstephenson/rbenv.git
+sudo mkdir -p ~/.rbenv/plugins/ruby-build
+echo 'export RBENV_ROOT=~/.rbenv' >> ~/.bash_profile
+echo 'export PATH=$RBENV_ROOT/bin:$PATH' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 source ~/.bash_profile
-rbenv install 2.4.2
-rbenv rehash
-rbenv global 2.4.2
+sudo mkdir ~/,rbenv/plugins
+cd ~/,rbenv/plugins
+sudo git clone git://github.com/sstephenson/ruby-build.git
+sudo yum install -y libffi-devel openssl-devel
 ruby -v
+sudo rbenv install 2.4.2
+sudo rbenv rehash
+sudo rbenv global 2.4.2
 which ruby
 
 sudo mkdir -p /var/www/bookshelf-web
