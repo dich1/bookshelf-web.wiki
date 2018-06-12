@@ -12,8 +12,8 @@ echo 'export RBENV_ROOT=~/.rbenv' >> ~/.bash_profile
 echo 'export PATH=$RBENV_ROOT/bin:$PATH' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 source ~/.bash_profile
-sudo mkdir ~/,rbenv/plugins
-cd ~/,rbenv/plugins
+sudo mkdir ~/.rbenv/plugins
+cd ~/.rbenv/plugins
 sudo git clone git://github.com/sstephenson/ruby-build.git
 sudo yum install -y libffi-devel openssl-devel
 ruby -v
