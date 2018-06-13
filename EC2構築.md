@@ -33,4 +33,5 @@ sudo bundle install --path vendor/bundle
 sudo yum install postgresql-devel
 sudo yum install postgresql-server
 sudo gem install pg
+sudo rbenv rehash
 ```
