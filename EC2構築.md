@@ -13,13 +13,12 @@ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 source ~/.bash_profile
 visudo
 # 権限設定
-sudo mkdir ~/.rbenv/plugins
-cd ~/.rbenv/plugins
+sudo mkdir /usr/local/rbenv/plugins
+cd /usr/local/rbenv/plugins
 sudo git clone git://github.com/sstephenson/ruby-build.git
 sudo yum install -y libffi-devel openssl-devel
 ruby -v
 sudo rbenv install 2.4.2
-sudo rbenv rehash
 sudo rbenv global 2.4.2
 which ruby
 
