@@ -11,7 +11,7 @@ echo 'export RBENV_ROOT=/usr/local/rbenv' >> ~/.bash_profile
 echo 'export PATH=$RBENV_ROOT/bin:$PATH' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 source ~/.bash_profile
-visudo
+sudo visudo
 # 権限設定
 sudo mkdir /usr/local/rbenv/plugins
 cd /usr/local/rbenv/plugins
