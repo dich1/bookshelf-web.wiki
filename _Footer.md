@@ -133,5 +133,7 @@ http {
 ```
 visudo
 ```
+Defaults    env_keep += "RBENV_ROOT"
+
 Defaults    secure_path = /usr/local/rbenv/shims:/usr/local/rbenv/bin:/sbin:/bin:/usr/sbin:/usr/bin
 ```
