@@ -131,3 +131,7 @@ http {
 
 
 ```
+visudo
+```
+Defaults    secure_path = /usr/local/rbenv/shims:/usr/local/rbenv/bin:/sbin:/bin:/usr/sbin:/usr/bin
+```
