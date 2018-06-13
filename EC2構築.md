@@ -4,14 +4,15 @@ nginx -v
 sudo vim /etc/nginx/nginx.conf
 # 設定ファイル編集
 sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel git
-mkdir -p ~/.rbenv/shims ~/.rbenv/versions  
-cd ~/.rbenv
-sudo git clone git://github.com/sstephenson/rbenv.git
-sudo mkdir -p ~/.rbenv/plugins/ruby-build
-echo 'export RBENV_ROOT=~/.rbenv' >> ~/.bash_profile
+cd /usr/local
+sudo git clone git://github.com/sstephenson/rbenv.git rbenv
+sudo mkdir /usr/local/rbenv/shims /usr/local/rbenv/versions
+echo 'export RBENV_ROOT=/usr/local/rbenv' >> ~/.bash_profile
 echo 'export PATH=$RBENV_ROOT/bin:$PATH' >> ~/.bash_profile
-echo 'eval "$(.rbenv init -)"' >> ~/.bash_profile
+echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 source ~/.bash_profile
+visudo
+# 権限設定
 sudo mkdir ~/.rbenv/plugins
 cd ~/.rbenv/plugins
 sudo git clone git://github.com/sstephenson/ruby-build.git
