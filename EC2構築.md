@@ -2,7 +2,7 @@
 sudo yum install nginx
 nginx -v
 sudo vim /etc/nginx/nginx.conf
-# 設定ファイル編集
+# nginx設定ファイル編集
 sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel git
 cd /usr/local
 sudo git clone git://github.com/sstephenson/rbenv.git rbenv
@@ -34,4 +34,7 @@ sudo yum install postgresql-devel
 sudo yum install postgresql-server
 sudo gem install pg
 sudo rbenv rehash
+
+sudo vim ~/.ssh/config
+# ssh設定ファイル編集
 ```
