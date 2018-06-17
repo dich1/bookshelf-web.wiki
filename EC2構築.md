@@ -24,6 +24,7 @@ which ruby
 ruby -v
 
 sudo mkdir -p /var/www/bookshelf-web
+sudo chown ec2-user:ec2-user -R /var/www/bookshelf-web
 cd /var/www/bookshelf-web
 sudo gem install bundler --no-rdoc --no-ri
 sudo rbenv rehash
@@ -37,4 +38,10 @@ sudo rbenv rehash
 sudo vim ~/.ssh/config
 # ssh設定ファイル編集
 chmod 600 ~/.ssh/config
+
+sudo su -
+useradd deploy
+passwd deploy
+exit
+su - deploy
 ```
