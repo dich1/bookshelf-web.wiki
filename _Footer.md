@@ -136,6 +136,7 @@ visudo
 Defaults    env_keep += "RBENV_ROOT"
 
 Defaults    secure_path = /usr/local/rbenv/shims:/usr/local/rbenv/bin:/sbin:/bin:/usr/sbin:/usr/bin
+Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/home/ec2-user/.rbenv/bin:/usr/local/bin
 ```
 ```
 .ssh/config
