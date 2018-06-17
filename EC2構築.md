@@ -18,9 +18,9 @@ cd /usr/local/rbenv/plugins
 sudo git clone git://github.com/sstephenson/ruby-build.git
 sudo yum install -y libffi-devel openssl-devel
 rbenv -v
-sudo rbenv install 2.4.2
+sudo rbenv install 2.4.2p198
 sudo rbenv rehash
-sudo rbenv global 2.4.2
+sudo rbenv global 2.4.2p198
 which ruby
 ruby -v
 
