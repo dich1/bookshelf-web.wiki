@@ -36,4 +36,5 @@ sudo rbenv rehash
 
 sudo vim ~/.ssh/config
 # ssh設定ファイル編集
+chmod 600 ~/.ssh/config
 ```
