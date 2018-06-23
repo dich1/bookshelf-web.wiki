@@ -26,14 +26,14 @@ ruby -v
 sudo mkdir -p /var/www/bookshelf-web
 sudo chown ec2-user:ec2-user -R /var/www/bookshelf-web
 cd /var/www/bookshelf-web
-sudo gem install bundler --no-rdoc --no-ri
-sudo rbenv rehash
-sudo bundle init
-sudo bundle install --path vendor/bundle
+rbenv exec gem install bundler
+rbenv rehash
+rbenv exec bundle init
+rbenv exec bundle install --path vendor/bundle
 sudo yum install postgresql-devel
 sudo yum install postgresql-server
-sudo gem install pg
-sudo rbenv rehash
+rbenv exec gem install pg
+rbenv rehash
 
 sudo vim ~/.ssh/config
 # ssh設定ファイル編集
