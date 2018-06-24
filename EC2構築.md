@@ -48,6 +48,8 @@ sudo vim ~/.ssh/config
 # ssh設定ファイル編集
 chmod 600 ~/.ssh/config
 
+echo 'export DB_HOST="DB接続先"' >> ~/.bash_profile
+echo 'export DB_USERNAME="実行ユーザー名"' >> ~/.bash_profile
 echo 'export AWS_ACCESS_KEY_ID="アクセスキー"' >> ~/.bash_profile
 echo 'export AWS_SECRET_ACCESS_KEY="シークレットアクセスキー"' >> ~/.bash_profile
 echo 'export S3_BUCKET_NAME="本画像"' >> ~/.bash_profile
