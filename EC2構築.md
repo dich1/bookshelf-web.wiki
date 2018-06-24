@@ -41,6 +41,9 @@ sudo yum install postgresql-server
 rbenv exec gem install pg
 rbenv rehash
 
+sudo /sbin/service postgresql initdb
+sudo /sbin/service postgresql start
+
 sudo vim ~/.ssh/config
 # ssh設定ファイル編集
 chmod 600 ~/.ssh/config
