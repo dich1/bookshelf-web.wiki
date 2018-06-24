@@ -1,4 +1,10 @@
 ```
+sudo su -
+useradd deploy
+passwd deploy
+exit
+su - deploy
+
 sudo yum install nginx
 nginx -v
 sudo vim /etc/nginx/nginx.conf
@@ -38,6 +44,13 @@ rbenv rehash
 sudo vim ~/.ssh/config
 # ssh設定ファイル編集
 chmod 600 ~/.ssh/config
+
+echo 'export AWS_ACCESS_KEY_ID="アクセスキー"' >> ~/.bash_profile
+echo 'export AWS_SECRET_ACCESS_KEY="シークレットアクセスキー"' >> ~/.bash_profile
+echo 'export S3_BUCKET_NAME="本画像"' >> ~/.bash_profile
+echo 'export APP_ID="facebookアプリID"' >> ~/.bash_profile
+echo 'export APP_SECRET="facebookシークレットキー"' >> ~/.bash_profile
+source ~/.bash_profile
 
 sudo su -
 useradd deploy
