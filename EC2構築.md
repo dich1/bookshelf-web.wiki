@@ -9,6 +9,9 @@ sudo yum install nginx
 nginx -v
 sudo vim /etc/nginx/nginx.conf
 # nginx設定ファイル編集
+sudo service nginx status
+sudo service nginx reload
+sudo service nginx restart
 sudo yum -y install gcc-c++ openssl-devel git readline-devel
 mkdir ~/.rbenv
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
