@@ -56,6 +56,7 @@ echo 'export AWS_SECRET_ACCESS_KEY="シークレットアクセスキー"' >> ~/
 echo 'export S3_BUCKET_NAME="本画像"' >> ~/.bash_profile
 echo 'export APP_ID="facebookアプリID"' >> ~/.bash_profile
 echo 'export APP_SECRET="facebookシークレットキー"' >> ~/.bash_profile
+echo 'export SECRET_KEY_BASE="f349f78cd68f3e714fb1e9861f47bb0c6f7a59399746eab09818d8a1e4110fb8d949699327aee62752c35eb8df63ff623ba90502530ca9f74d26f6073909ff05"' >> ~/.bash_profile
 source ~/.bash_profile
 
 sudo su -
