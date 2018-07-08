@@ -4,6 +4,7 @@ https://qiita.com/shizuma/items/2b2f873a0034839e47ce
 https://qiita.com/naoki_mochizuki/items/657aca7531b8948d267b
 https://qiita.com/tisk_jdb/items/61025d32862555846865
 
+```
 # secret.yml設定
 bundle exec cap production deploy:cp_config_files
 
@@ -21,3 +22,4 @@ ssh　本番に接続
 cd /var/www/bookshelf-web/current/
 bundle exec puma -C config/puma.rb -d
 bundle exec pumactl restart
+```
