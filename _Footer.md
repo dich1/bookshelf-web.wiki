@@ -38,8 +38,8 @@ http {
     include /etc/nginx/conf.d/*.conf;
 
     index   index.html index.htm;
-    upstream unicorn {
-        server unix:/tmp/unicorn.sock;
+    upstream puma {
+        server unix:/tmp/puma.sock;
     }
 
     server {
@@ -54,7 +54,7 @@ http {
         include /etc/nginx/default.d/*.conf;
 
         location / {
-            proxy_pass http://unicorn;
+            proxy_pass http://puma;
         }
 
         # redirect server error pages to the static page /40x.html
