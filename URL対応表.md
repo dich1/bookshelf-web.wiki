@@ -22,8 +22,8 @@
 | 本削除 | delete /api/books/:id |  |
 | 貸出一覧取得 | get /api/books/:book_id/lendings |  |
 | 貸出登録 | post /api/books/:book_id/lendings |  |
-| 貸出更新(返却予定日更新) | patch /api/books/:book_id/lendings/:id | |
-| 貸出削除(返却日更新) | delete /api/books/:book_id/lendings/:id | |
+| 貸出更新(返却予定日更新) | patch /api/lendings/:id | |
+| 貸出削除(返却日更新) | delete /api/lendings/:id | |
 | メモ取得 | get /api/memos/:id |  |
 | メモ登録 | post /api/memos/ |  |
 | メモ更新 | patch /api/memos/:id |  |
