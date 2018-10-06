@@ -6,7 +6,6 @@
 | 本登録 | post /api/book/ | title image status |
 | 本更新 | put /api/book/ | id title image status |
 | 本削除 | delete /api/book/ | id |
-| 申請中更新 | put /api/book/petition/ | id |
 | 貸出中更新 | put /api/book/reading/ | id |
 | 保管中更新 | put /api/book/safekeeping/ | id |
 | 返却日更新 | put /api/book/return-date/ | id return-date |
